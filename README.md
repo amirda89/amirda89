@@ -9,6 +9,7 @@
 
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=amirda89&theme=dark&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
 
 ## Connect with me:
 
@@ -50,8 +51,3 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=amirda89&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=amirda89&theme=dark&hide_border=true" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
-</p>
