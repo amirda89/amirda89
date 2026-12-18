@@ -38,16 +38,3 @@
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=5ne7n3um8ym2shdzdf7bqw684&theme=transparent&count=3&width=500&radius=15&time=0&progress=0&album=1&profile=off)
 
-<img src="https://github-readme-stats.vercel.app/api?username=amirda89&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="amirda89 GitHub stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=amirda89&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=amirda89&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
-
