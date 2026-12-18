@@ -5,8 +5,10 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=amirdaGankhuyag&color=blue&style=flat)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=amirda89&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=amirda89&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+</p>
 
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=amirda89&theme=dark&hide_border=true)
