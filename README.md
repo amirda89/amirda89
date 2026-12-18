@@ -36,5 +36,5 @@
 </p>
 
 <div data-importer="music" align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?count=5?user=5ne7n3um8ym2shdzdf7bqw684" alt="Spotify recently played"  />
+  <img src="https://spotify-recently-played-readme.vercel.app/api?user=5ne7n3um8ym2shdzdf7bqw684" alt="Spotify recently played"  />
 </div>
