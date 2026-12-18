@@ -38,5 +38,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
 </span>
 
+<img data-importer="snake" src="https://raw.githubusercontent.com/amirda89/amirda89/snake-output/snake.svg" alt="Snake animation" />
+
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=5ne7n3um8ym2shdzdf7bqw684&theme=transparent&count=3&width=500&radius=15&time=0&progress=0&album=1&profile=off)
 
