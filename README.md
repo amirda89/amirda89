@@ -36,3 +36,14 @@
 </p>
 
 ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=5ne7n3um8ym2shdzdf7bqw684&theme=transparent&count=3&width=500&radius=15&time=0&progress=0&album=1&profile=off)
+
+<table>
+  <tr>
+    <td width="55%">
+      <img src="https://github-readme-stats.vercel.app/api?username=amirda89&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="amirda89 GitHub stats" />
+    </td>
+    <td width="45%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirda89&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+    </td>
+  </tr>
+</table>
