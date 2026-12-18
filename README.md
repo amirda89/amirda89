@@ -13,7 +13,7 @@
 ## Connect with me:
 
 [<img align="left" alt="Amirda | LinkedIn" width="28px" src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" />](https://www.linkedin.com/in/amirdagankhuyag/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-amirda.site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://amirda.site)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://amirda.site)
 
 <br />
 <br />
