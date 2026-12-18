@@ -43,9 +43,3 @@
 <br />
 
 <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=5ne7n3um8ym2shdzdf7bqw684&theme=transparent&count=3&width=500&radius=15&time=0&progress=0&album=1&profile=off" alt="Spotify recently played" />
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouz/maurodesouz/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouz/maurodesouz/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouz/maurodesouz/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
