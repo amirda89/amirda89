@@ -27,8 +27,6 @@
   </a>
 </p>
 
-<br />
-
 ## Languages and Tools:
 
 <span align="left">
